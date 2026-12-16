@@ -5,6 +5,12 @@ body_class: page-news
 ---
 
 # <a name="news"></a> Latest News
+**16th December 2026** - Momentum has third synthesis engine. A Casio CZ-style phase distortion engine. The rest of the synth functions the same with arpeggiator and sequencer, plus the effects. If you have a Momentum, give it a try. If you have updated Momentum to firmware V2.00, you can use the SD card re-flashing mechanism.
+
+![Momentum-PD](Momentum-pd.jpg)
+
+**Momentum PD Synthesis V1.00** - [release page](https://github.com/Electrotechnique/Momentum-PD/releases/tag/v1.00)
+
 **16th November 2026** - I want to announce significant firmware updates for both synths. I'm sure you've all been following developments with AI and coding in particular. I decided to have another look at firmware for both synths and see if Claude Code could improve and add features. I'm very impressed with the results. TSynth is now at version V3.01 and Momentum at V2.00. If you want a more detailed summary of the changes made, the release pages will lead you to it, but briefly:
 
 ![TSynths and Momentums](SynthFamily2026.jpg)
