@@ -7,7 +7,7 @@ body_class: page-news
 # <a name="news"></a> Latest News
 **16th December 2026** - Momentum has third synthesis engine. A Casio CZ-style phase distortion engine. The rest of the synth functions the same with arpeggiator and sequencer, plus the effects. If you have a Momentum, give it a try. If you have updated Momentum to firmware V2.00, you can use the SD card re-flashing mechanism.
 
-![Momentum-PD](Momentum-pd.jpg)
+![Momentum-PD](momentum-pd.jpg)
 
 **Momentum PD Synthesis V1.00** - [release page](https://github.com/Electrotechnique/Momentum-PD/releases/tag/v1.00)
 
