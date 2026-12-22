@@ -8,8 +8,8 @@ body_class: page-news
 **22nd December 2026** - Momentum has a new UI with a much improved set of graphics for each page of the menu system. This is being released as V2.11. 
 **Momentum V2.11** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.11)
 
-![Momentum-OscMod](Momentum-OscMod.jpg)
-![Momentum-Filter](Momentum-Filter.jpg)
+![Momentum-OscMod](Momentum-OscMod.png)
+![Momentum-Filter](Momentum-Filter.png)
 
 **16th December 2026** - Momentum has third synthesis engine. A Casio CZ-style phase distortion engine. The rest of the synth functions the same with arpeggiator and sequencer, plus the effects. If you have a Momentum, give it a try. If you have updated Momentum to firmware V2.00, you can use the SD card re-flashing mechanism.
 
