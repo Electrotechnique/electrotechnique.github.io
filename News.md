@@ -6,7 +6,7 @@ body_class: page-news
 
 # <a name="news"></a> Latest News
 **22nd December 2026** - Momentum has a new UI with a much improved set of graphics for each page of the menu system. This is being released as V2.11. 
-**Momentum V2.11** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.11)
+**Momentum V2.11** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.11) - [update from your browser](flash/?synth=momentum)
 
 ![Momentum-OscMod](Momentum-OscMod.png)
 ![Momentum-Filter](Momentum-Filter.png)
