@@ -25,18 +25,6 @@ Questions: info@electrotechnique.cc
 KiCAD PCB files are available in Electrotechnique's [Github repository](https://github.com/Electrotechnique/TSynth-Teensy4.1/tree/master/Mechanical)
 
 ---
-# Resellers {#resellers}
- ![Coq au Lores](coq.png)	[~Coq Au Lo-Res - Germany and Europe~](https://www.coqaulores.de/produkt/electrotechnique-tsynth-pcb-front-panel-pack/)
- 
- ![ALS](als.png)		[~AnalogLabSwiss - Switzerland and Europe~](https://www.etsy.com/fr/shop/AnalogLabSwiss)
- 
- ![Inpublic](inpublic.png)		[~Inpublic - NY, USA~](https://shop.inpublic.space/)
- 
----
-[![~Bulk orders for resellers available on Tindie~](tindie-logo.png "Bulk Orders - Worldwide")](https://www.tindie.com/products/electrotechnique/tsynth-teensy-based-diy-synth-bulk-orders/)  [~Bulk orders for resellers available on Tindie~](https://www.tindie.com/products/electrotechnique/tsynth-teensy-based-diy-synth-bulk-orders/)
-
-[Discussion forum](https://github.com/ElectroTechnique/electrotechnique.github.io/discussions) 
-
 [Facebook Users Group](https://www.facebook.com/groups/418750379310464)
 
 ---
