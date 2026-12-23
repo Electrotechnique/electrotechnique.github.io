@@ -26,6 +26,14 @@
         "about": "Six operator FM, after the Yamaha DX7",
         "file": "firmware/momentum-dexed/MomentumDexed_V1.00.hex",
         "notes": "https://github.com/Electrotechnique/Momentum-Dexed/releases/tag/v1.00"
+      },
+      {
+        "id": "felucca",
+        "name": "Momentum-Felucca",
+        "version": "v1.0.1",
+        "about": "Four-track groovebox, from Felucca",
+        "file": "firmware/momentum-felucca/momentum_felucca_V1_01.hex",
+        "notes": "https://github.com/Electrotechnique/Momentum-Felucca/releases/tag/v1.0.1"
       }
     ]
   },
