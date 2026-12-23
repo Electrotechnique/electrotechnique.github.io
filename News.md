@@ -5,16 +5,6 @@ body_class: page-news
 ---
 
 # <a name="news"></a> Latest News
-**23rd December 2026** - Momentum has a new alternative firmware: Momentum-Felucca. It's a port of Felucca, Hügelton Instruments' groovebox firmware for the M-VAVE FM-1, and turns Momentum into a four-track groovebox. There are 13 synthesis engines, including FM, sample and drum kits, and a 64-step sequencer with parameter locks and motion recording. There are also songs, an arpeggiator, scales and chords, effects and a performance mode, which turns the buttons into live effects. It uses Momentum's display, encoders and LEDs, with a new layout of the controls, and keeps USB MIDI, USB host MIDI, TRS MIDI and audio over USB. Presets are saved in Momentum's own flash, so no SD card is needed.
-
-![Momentum-Felucca](momentum-felucca.jpg)
-
-The easiest way to install it is the new [web flasher](https://electrotechnique.cc/Momentum-Felucca/). Connect Momentum by USB, open the page in Chrome or Edge on a computer and click Flash, with nothing to install. The web flasher can also put a Momentum firmware hex back on afterwards.
-
-**Momentum-Felucca V1.0.1** - [release page](https://github.com/Electrotechnique/Momentum-Felucca/releases/tag/v1.0.1)
-
-Felucca is by Leo Kuroshita / Hügelton Instruments. This is an independent port, not supported by Hügelton.
-
 **22nd December 2026** - Momentum has a new UI with a much improved set of graphics for each page of the menu system. This is being released as V2.11. 
 **Momentum V2.11** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.11)
 
@@ -26,6 +16,16 @@ Felucca is by Leo Kuroshita / Hügelton Instruments. This is an independent port
 ![Momentum-PD](momentum-pd.jpg)
 
 **Momentum PD Synthesis V1.00** - [release page](https://github.com/Electrotechnique/Momentum-PD/releases/tag/v1.00)
+
+**22nd December 2026** - Momentum has a new alternative firmware: Momentum-Felucca. It's a port of Felucca, Hügelton Instruments' groovebox firmware for the M-VAVE FM-1, and turns Momentum into a four-track groovebox. There are 13 synthesis engines, including FM, sample and drum kits, and a 64-step sequencer with parameter locks and motion recording. There are also songs, an arpeggiator, scales and chords, effects and a performance mode, which turns the buttons into live effects. It uses Momentum's display, encoders and LEDs, with a new layout of the controls, and keeps USB MIDI, USB host MIDI, TRS MIDI and audio over USB. Presets are saved in Momentum's own flash, so no SD card is needed.
+
+![Momentum-Felucca](momentum-felucca.jpg)
+
+The easiest way to install it is the new [web flasher](https://electrotechnique.cc/Momentum-Felucca/). Connect Momentum by USB, open the page in Chrome or Edge on a computer and click Flash, with nothing to install. The web flasher can also put a Momentum firmware hex back on afterwards.
+
+**Momentum-Felucca V1.0.1** - [release page](https://github.com/Electrotechnique/Momentum-Felucca/releases/tag/v1.0.1)
+
+Felucca is by Leo Kuroshita / Hügelton Instruments. This is an independent port, not supported by Hügelton.
 
 **16th November 2026** - I want to announce significant firmware updates for both synths. I'm sure you've all been following developments with AI and coding in particular. I decided to have another look at firmware for both synths and see if Claude Code could improve and add features. I'm very impressed with the results. TSynth is now at version V3.01 and Momentum at V2.00. If you want a more detailed summary of the changes made, the release pages will lead you to it, but briefly:
 
