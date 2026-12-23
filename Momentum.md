@@ -19,8 +19,7 @@ title: Momentum
 </section>
 
 <div class="note" markdown="1">
-**New: Momentum-Felucca firmware.** Turns Momentum into a four-track groovebox running Felucca, Hügelton Instruments' firmware for the M-VAVE FM-1.
-Install it from your browser with the **[web flasher](https://electrotechnique.cc/Momentum-Felucca/)** (Chrome, Edge or Opera on a computer), or see the [releases and source on GitHub](https://github.com/Electrotechnique/Momentum-Felucca).
+**Other firmware to try.** Momentum can run other firmware besides its own. Try them from your browser with the **[web flasher](flash/?synth=momentum)** (Chrome, Edge or Opera on a computer).
 </div>
 
 # Specifications  
