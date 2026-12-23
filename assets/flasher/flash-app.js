@@ -2,7 +2,8 @@
 //   1. Web Serial: open the synth's USB serial port at 134 baud, which restarts a Teensy into its bootloader
 //      (the "soft reboot" PJRC's tools use).
 //   2. WebHID: the bootloader (HalfKay, 16C0:0478) takes the image. flasher.js plans and sends the reports.
-// The synth is picked on the page, or by the link: /flash/?synth=momentum or ?synth=tsynth.
+// The synth and firmware are picked on the page, or by the link: /flash/?synth=momentum, ?synth=momentum&fw=pd,
+// ?synth=tsynth. firmware.json lists each synth's firmwares.
 import { TEENSY_VID, HALFKAY_PID, BOARDS, parseHex, checkImage, planReports, flashReports } from './flasher.js';
 
 const $ = (id) => document.getElementById(id);
@@ -60,48 +61,75 @@ function useText(name, text, seq) {
     refresh();
 }
 
-function showLatest() {
+let wantedFw = new URLSearchParams(location.search).get('fw');
+
+// The chosen synth's firmwares as radios, before the "file from this computer" choice.
+function showFirmwares() {
     const p = product();
     for (const el of document.querySelectorAll('[data-synth]'))
         el.hidden = el.dataset.synth !== synth();
+    const box = $('fl-fws');
+    box.innerHTML = '';
     if (!p) {
-        $('fl-latest-sub').textContent = "Couldn't load the firmware list. Choose a file from this computer instead.";
+        box.innerHTML = '<p class="sub">Couldn\'t load the firmware list. Choose a file from this computer instead.</p>';
+        document.querySelector('input[name=src][value=file]').checked = true;
         return;
     }
-    $('fl-latest-name').textContent = `${p.name} ${p.version} (latest)`;
-    $('fl-latest-sub').innerHTML = '';
-    const a = document.createElement('a');
-    a.href = p.notes;
-    a.textContent = "What's in this release";
-    $('fl-latest-sub').append(`${p.file.split('/').pop()} · `, a);
+    const pick = p.firmware.find((f) => f.id === wantedFw) || p.firmware[0];
+    wantedFw = null;
+    for (const f of p.firmware) {
+        const label = document.createElement('label');
+        label.className = 'choice';
+        const input = document.createElement('input');
+        input.type = 'radio';
+        input.name = 'src';
+        input.value = f.id;
+        input.checked = f === pick;
+        input.addEventListener('change', chooseSource);
+        const span = document.createElement('span');
+        const b = document.createElement('b');
+        b.textContent = `${f.name} ${f.version}`;
+        const sub = document.createElement('span');
+        sub.className = 'sub';
+        const a = document.createElement('a');
+        a.href = f.notes;
+        a.textContent = "What's in this release";
+        sub.append(`${f.about} · ${f.file.split('/').pop()} · `, a);
+        span.append(b, document.createElement('br'), sub);
+        label.append(input, span);
+        box.append(label);
+    }
 }
 
-async function chooseSource() {
+async function chooseSource(e) {
     const seq = ++loadSeq;
     image = null;
     setCheck('');
     refresh();
-    showLatest();
+    if (!e || e.target.name === 'synth')
+        showFirmwares();
     const p = product();
-    if (!p)
-        return;
-    if (document.querySelector('input[name=src]:checked').value === 'latest') {
-        setCheck('Downloading…');
-        try {
-            const r = await fetch(new URL(p.file, base), { cache: 'no-cache' });
-            if (!r.ok)
-                throw new Error(`the download failed (${r.status})`);
-            useText(p.file.split('/').pop(), await r.text(), seq);
-        } catch (e) {
-            if (seq === loadSeq)
-                setCheck(`Couldn't download the firmware: ${e.message}.`, false);
-        }
-    } else {
+    const src = document.querySelector('input[name=src]:checked').value;
+    if (src === 'file') {
         const f = $('fl-file').files[0];
         if (f)
             useText(f.name, await f.text(), seq);
         else
             setCheck('Choose a .hex file.');
+        return;
+    }
+    const fw = p && p.firmware.find((f) => f.id === src);
+    if (!fw)
+        return;
+    setCheck('Downloading…');
+    try {
+        const r = await fetch(new URL(fw.file, base), { cache: 'no-cache' });
+        if (!r.ok)
+            throw new Error(`the download failed (${r.status})`);
+        useText(fw.file.split('/').pop(), await r.text(), seq);
+    } catch (err) {
+        if (seq === loadSeq)
+            setCheck(`Couldn't download the firmware: ${err.message}.`, false);
     }
 }
 
@@ -209,11 +237,11 @@ $('fl-connect').addEventListener('click', () => run(async () => {
     await program(ds[0]);
 }));
 
-for (const r of document.querySelectorAll('input[name=synth], input[name=src]'))
+for (const r of document.querySelectorAll('input[name=synth], input[name=src][value=file]'))
     r.addEventListener('change', chooseSource);
 $('fl-file').addEventListener('change', () => {
     document.querySelector('input[name=src][value=file]').checked = true;
-    chooseSource();
+    chooseSource({ target: $('fl-file') });
 });
 
 const wanted = new URLSearchParams(location.search).get('synth');
