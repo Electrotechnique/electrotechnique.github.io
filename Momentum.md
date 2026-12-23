@@ -13,6 +13,7 @@ title: Momentum
       <a class="btn" href="shop#momentum">Buy Momentum</a>
       <a class="btn btn-outline" href="https://github.com/ElectroTechnique/Momentum/blob/main/Manual/Momentum%20User%20Manual.pdf">User manual &amp; build guide</a>
       <a class="btn btn-outline" href="https://github.com/ElectroTechnique/Momentum/releases">Latest firmware</a>
+      <a class="btn btn-outline" href="flash/?synth=momentum">Update firmware from your browser</a>
     </div>
   </div>
 </section>

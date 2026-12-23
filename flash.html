@@ -1,0 +1,108 @@
+---
+layout: default
+title: Update firmware
+permalink: /flash/
+body_class: page-flash
+description: Update the firmware on a Momentum or TSynth from Chrome or Edge, with no software to install.
+---
+
+<style>
+  .flash { max-width: 760px; }
+  .flash h1 { margin-bottom: 4px; }
+  .flash .lede { color: var(--muted); margin-top: 0; }
+  .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px 24px; margin: 18px 0; }
+  .step h2 { font-size: 20px; margin: 0 0 12px; display: flex; gap: 10px; align-items: center; }
+  .step .n { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: 14px; font-weight: 800; flex: none; }
+  .step ul { margin: 0; padding-left: 1.1em; }
+  .synths { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 560px) { .synths { grid-template-columns: 1fr; } }
+  .choice { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; margin: 8px 0; cursor: pointer; background: var(--bg); }
+  .synths .choice { margin: 0; }
+  .choice:has(input:checked) { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+  .choice input { margin-top: 6px; accent-color: var(--accent); }
+  .sub { color: var(--muted); font-size: 15px; }
+  .check { margin: 12px 0 0; font-size: 15px; font-weight: 600; }
+  .check.ok { color: #1b7f3b; }
+  .check.bad, #fl-status.bad { color: #b42318; }
+  #fl-status { margin: 14px 0 0; min-height: 1.6em; font-weight: 600; }
+  #fl-status.ok { color: #1b7f3b; }
+  .flash button { font: inherit; font-weight: 600; }
+  .flash button:disabled { opacity: .45; cursor: not-allowed; }
+  progress { width: 100%; height: 12px; margin-top: 12px; accent-color: var(--accent); }
+  details { margin-top: 12px; }
+  summary { cursor: pointer; color: var(--muted); font-size: 15px; }
+  #fl-log { font: 13px/1.45 "JetBrains Mono", ui-monospace, Consolas, monospace; white-space: pre-wrap; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 10px; margin-top: 8px; max-height: 220px; overflow: auto; }
+  #fl-unsupported { display: none; border-color: #b42318; }
+  .flash [hidden] { display: none !important; }
+</style>
+
+<div class="flash">
+  <div class="eyebrow">Momentum · TSynth</div>
+  <h1>Update firmware</h1>
+  <p class="lede">Install the latest firmware on your Momentum or TSynth from this page. There's nothing to install on your computer, and it takes about half a minute.</p>
+
+  <section class="step" id="fl-unsupported" role="alert">
+    <h2>This browser can't update firmware</h2>
+    <p>Updating needs the Web Serial and WebHID features, which only Chrome, Edge and Opera have on a computer. Firefox, Safari, and phones and tablets can't do it.
+      Open this page in one of those browsers, or download the firmware from GitHub and use Teensy Loader or TyUploader.</p>
+  </section>
+
+  <section class="step">
+    <h2><span class="n">1</span>Choose your synth</h2>
+    <div class="synths">
+      <label class="choice"><input type="radio" name="synth" value="momentum" checked><span><b>Momentum</b><br><span class="sub">Teensy MicroMod</span></span></label>
+      <label class="choice"><input type="radio" name="synth" value="tsynth"><span><b>TSynth</b><br><span class="sub">Teensy 4.1</span></span></label>
+    </div>
+  </section>
+
+  <section class="step">
+    <h2><span class="n">2</span>Before you start</h2>
+    <ul>
+      <li>Connect the synth's USB port (on Momentum, the <b>USB Power</b> socket) to the computer with a USB data cable. A charge-only cable won't work.</li>
+      <li><b>Close Teensy Loader, TyUploader, TyCommander and any serial monitor.</b> If one of them is open it can program the board at the same time, and the update is spoiled.</li>
+      <li>Patches, performances and sequences on the SD card aren't affected.</li>
+    </ul>
+  </section>
+
+  <section class="step">
+    <h2><span class="n">3</span>Choose the firmware</h2>
+    <label class="choice">
+      <input type="radio" name="src" value="latest" checked>
+      <span><b id="fl-latest-name">Latest firmware</b><br><span class="sub" id="fl-latest-sub">Loading…</span></span>
+    </label>
+    <label class="choice">
+      <input type="radio" name="src" value="file">
+      <span><b>A .hex file from this computer</b><br><span class="sub">For example an older release, or an alternative firmware.</span><br>
+        <input type="file" id="fl-file" accept=".hex,text/plain" aria-label="Firmware hex file" style="margin-top:8px;max-width:100%"></span>
+    </label>
+    <p class="sub" data-synth="momentum">Momentum-Felucca, the groovebox firmware, has <a href="https://electrotechnique.cc/Momentum-Felucca/">its own flasher</a>.</p>
+    <p class="check" id="fl-check" aria-live="polite"></p>
+  </section>
+
+  <section class="step">
+    <h2><span class="n">4</span>Update</h2>
+    <p class="sub" style="margin-top:0">Click Update and pick your synth in the list the browser shows. It restarts into its bootloader, and its screen stops updating.
+      The first time, the browser then asks once more: pick the device in that list too.
+      If you've already put the synth in bootloader mode with its button, use <b>Connect to the bootloader</b> instead.</p>
+    <div class="btn-row">
+      <button id="fl-go" class="btn" disabled>Update</button>
+      <button id="fl-connect" class="btn btn-outline" disabled>Connect to the bootloader</button>
+    </div>
+    <p id="fl-status" role="status" aria-live="polite"></p>
+    <progress id="fl-bar" max="1" value="0" hidden></progress>
+    <details><summary>Details</summary><div id="fl-log"></div></details>
+  </section>
+
+  <section class="step">
+    <h2>If something goes wrong</h2>
+    <p style="margin-top:0">A failed update can always be fixed. The bootloader lives on its own chip, and an update can't damage it.</p>
+    <ul>
+      <li data-synth="momentum"><b>Press Momentum's Boot button</b>, then click <b>Connect to the bootloader</b> and update again.
+        On V1.2 boards the button is through the hole in the case between the Audio and MIDI In sockets. V1.1 boards have a Boot pad instead: see "Flashing Firmware" in the Momentum user manual.</li>
+      <li data-synth="tsynth"><b>Press the button on TSynth's Teensy 4.1</b>, then click <b>Connect to the bootloader</b> and update again.</li>
+      <li>If your synth isn't in the first list, check the cable, and that nothing else has its serial port open.</li>
+    </ul>
+  </section>
+</div>
+
+<script type="module" src="{{ '/assets/flasher/flash-app.js' | relative_url }}"></script>
