@@ -1,0 +1,16 @@
+{
+  "momentum": {
+    "name": "Momentum",
+    "board": "micromod",
+    "version": "V2.11",
+    "file": "firmware/momentum/MomentumV2_11.hex",
+    "notes": "https://github.com/Electrotechnique/Momentum/releases/tag/V2.11"
+  },
+  "tsynth": {
+    "name": "TSynth",
+    "board": "teensy41",
+    "version": "V3.01",
+    "file": "firmware/tsynth/firmware_V3_01.hex",
+    "notes": "https://github.com/Electrotechnique/TSynth-Teensy4.1/releases/tag/V3.01"
+  }
+}

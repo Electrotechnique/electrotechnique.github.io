@@ -13,6 +13,7 @@ title: TSynth
       <a class="btn" href="shop#tsynth-pcb-front-panel">Buy PCB &amp; panel</a>
       <a class="btn btn-outline" href="https://github.com/ElectroTechnique/TSynth-Teensy4.1/tree/master/Documents">Build guide &amp; manual</a>
       <a class="btn btn-outline" href="https://github.com/ElectroTechnique/TSynth-Teensy4.1/tree/master/Firmware">Firmware</a>
+      <a class="btn btn-outline" href="flash/?synth=tsynth">Update firmware from your browser</a>
     </div>
   </div>
 </section>
