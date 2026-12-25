@@ -6,10 +6,10 @@
       {
         "id": "momentum",
         "name": "Momentum",
-        "version": "V2.11",
+        "version": "V2.20",
         "about": "The standard firmware",
-        "file": "firmware/momentum/MomentumV2_11.hex",
-        "notes": "https://github.com/Electrotechnique/Momentum/releases/tag/V2.11"
+        "file": "firmware/momentum/MomentumV2_20.hex",
+        "notes": "https://github.com/Electrotechnique/Momentum/releases/tag/V2.20"
       },
       {
         "id": "pd",
