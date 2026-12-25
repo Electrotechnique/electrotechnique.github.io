@@ -5,8 +5,14 @@ body_class: page-news
 ---
 
 # <a name="news"></a> Latest News
+**26th December 2026** - Momentum now has a stereo ping-pong delay, which can sync to MIDI clock or the sequencer tempo and sits between the ensemble and the reverb. There are also extra FX parameters to play with: low cut, tone, modulation and width for the delay, and pre-delay, tone, modulation and diffusion for the reverb.
+
+**Momentum V2.20** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.20) - [update from your browser](flash/?synth=momentum)
+
+---
+
 **22nd December 2026** - Momentum has a new UI with a much improved set of graphics for each page of the menu system. This is being released as V2.11. 
-**Momentum V2.11** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.11) - [update from your browser](flash/?synth=momentum)
+**Momentum V2.11** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.11)
 
 ![Momentum-OscMod](Momentum-OscMod.png)
 ![Momentum-Filter](Momentum-Filter.png)
