@@ -5,6 +5,14 @@ body_class: page-news
 ---
 
 # <a name="news"></a> Latest News
+**26th December 2026** - Momentum's Harmonic waveform now has 64 waves to choose from, separately for each oscillator and saved with the patch. There are organs, electric pianos, clavs, voices, FM, strings, wind, basses, chip sounds and more. The new waves are based on the [AKWF (Adventure Kid Waveforms)](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) wavetables. Set the waveform to Harmonic and the top left encoder on the Osc 1 and Osc 2 pages chooses the wave. Existing patches keep their original waves.
+
+![Choosing a Harmonic wave on Momentum's Osc 2 page](Momentum-HarmonicWave.png)
+
+**Momentum V2.30** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.30) - [update from your browser](flash/?synth=momentum)
+
+---
+
 **26th December 2026** - Momentum now has a stereo ping-pong delay, which can sync to MIDI clock or the sequencer tempo and sits between the ensemble and the reverb. There are also extra FX parameters to play with: low cut, tone, modulation and width for the delay, and pre-delay, tone, modulation and diffusion for the reverb.
 
 **Momentum V2.20** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.20) - [update from your browser](flash/?synth=momentum)
