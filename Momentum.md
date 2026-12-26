@@ -11,7 +11,7 @@ title: Momentum
     <p class="lede">DIY 12-voice virtual analogue polyphonic synthesizer based on <a href="TSynth">TSynth</a>.</p>
     <div class="btn-row">
       <a class="btn" href="shop#momentum">Buy Momentum</a>
-      <a class="btn btn-outline" href="https://github.com/ElectroTechnique/Momentum/blob/main/Manual/Momentum%20User%20Manual%20V2_20.pdf">User manual &amp; build guide</a>
+      <a class="btn btn-outline" href="https://github.com/ElectroTechnique/Momentum/blob/main/Manual/Momentum%20User%20Manual%20V2_30.pdf">User manual &amp; build guide</a>
       <a class="btn btn-outline" href="https://github.com/ElectroTechnique/Momentum/releases">Latest firmware</a>
       <a class="btn btn-outline" href="flash/?synth=momentum">Update firmware from your browser</a>
     </div>
