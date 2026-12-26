@@ -9,7 +9,7 @@ body_class: page-news
 
 ![Choosing a Harmonic wave on Momentum's Osc 2 page](Momentum-HarmonicWave.png)
 
-**Momentum V2.30** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.30) - [update from your browser](flash/?synth=momentum)
+**Momentum V2.31** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.31) - [update from your browser](flash/?synth=momentum)
 
 ---
 
