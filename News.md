@@ -5,6 +5,14 @@ body_class: page-news
 ---
 
 # <a name="news"></a> Latest News
+**27th December 2026** - Momentum now has a [patch editor](editor/) that runs in your web browser, with nothing to install. Connect Momentum by USB and open the page in Chrome, Edge or Firefox to see every setting of a patch at once. You hear changes as you make them, and settings changed on Momentum also change in the editor. Patches can be saved to Momentum's SD card, or to a file on your computer. The editor needs V2.32 to read and save whole patches.
+
+[![The Momentum patch editor in a web browser](Momentum-Editor.png)](editor/)
+
+**Momentum V2.32** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.32) - [update from your browser](flash/?synth=momentum)
+
+---
+
 **26th December 2026** - Momentum's Harmonic waveform now has 64 waves to choose from, separately for each oscillator and saved with the patch. There are organs, electric pianos, clavs, voices, FM, strings, wind, basses, chip sounds and more. The new waves are based on the [AKWF (Adventure Kid Waveforms)](https://github.com/KristofferKarlAxelEkstrand/AKWF-FREE) wavetables. Set the waveform to Harmonic and the top left encoder on the Osc 1 and Osc 2 pages chooses the wave. Existing patches keep their original waves.
 
 ![Choosing a Harmonic wave on Momentum's Osc 2 page](Momentum-HarmonicWave.png)
