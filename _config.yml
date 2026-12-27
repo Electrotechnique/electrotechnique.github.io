@@ -31,6 +31,8 @@ exclude:
   - Gemfile.lock
   - "*.zip"
   - README.md
+  - editor/test.html
+  - editor/test-tsynth.js
 include:
   - TSynthV2_34DISP.zip
   - TSynth_V2_33_MADCTL_Offset.zip
