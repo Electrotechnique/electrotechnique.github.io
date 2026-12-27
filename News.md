@@ -5,9 +5,21 @@ body_class: page-news
 ---
 
 # <a name="news"></a> Latest News
-**27th December 2026** - Momentum now has a [patch editor](editor/) that runs in your web browser, with nothing to install. Connect Momentum by USB and open the page in Chrome, Edge or Firefox to see every setting of a patch at once. You hear changes as you make them, and settings changed on Momentum also change in the editor. Patches can be saved to Momentum's SD card, or to a file on your computer. The editor needs V2.32 to read and save whole patches.
+**27th December 2026** - TSynth now has a [patch editor](editor/?synth=tsynth) that runs in your web browser too, with nothing to install. Connect TSynth by USB and open the page in Chrome, Edge or Firefox to see every setting of a patch at once. You hear changes as you make them, and settings changed on TSynth also change in the editor. Patches can be saved to TSynth's SD card, or to a file on your computer.
 
-[![The Momentum patch editor in a web browser](Momentum-Editor.png)](editor/)
+The editor needs TSynth firmware V3.04. This version also fixes the oscillator levels after switching from X-Mod to XOR, saves the LFO rate you hear when tempo sync is on, sends the right MIDI CC values from the Osc Mix knob, and ignores a Program Change to a patch that doesn't exist.
+
+The [editor page](editor/) now has a menu to choose between Momentum and TSynth.
+
+[![The TSynth patch editor in a web browser](TSynth-Editor.png)](editor/?synth=tsynth)
+
+**TSynth V3.04** - [release page](https://github.com/Electrotechnique/TSynth-Teensy4.1/releases/tag/V3.04) - [update from your browser](flash/?synth=tsynth)
+
+---
+
+**27th December 2026** - Momentum now has a [patch editor](editor/?synth=momentum) that runs in your web browser, with nothing to install. Connect Momentum by USB and open the page in Chrome, Edge or Firefox to see every setting of a patch at once. You hear changes as you make them, and settings changed on Momentum also change in the editor. Patches can be saved to Momentum's SD card, or to a file on your computer. The editor needs V2.32 to read and save whole patches.
+
+[![The Momentum patch editor in a web browser](Momentum-Editor.png)](editor/?synth=momentum)
 
 **Momentum V2.32** - [release page](https://github.com/Electrotechnique/Momentum/releases/tag/V2.32) - [update from your browser](flash/?synth=momentum)
 

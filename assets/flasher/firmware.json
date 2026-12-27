@@ -44,10 +44,10 @@
       {
         "id": "tsynth",
         "name": "TSynth",
-        "version": "V3.03",
+        "version": "V3.04",
         "about": "The standard firmware",
-        "file": "firmware/tsynth/firmware_V3_03.hex",
-        "notes": "https://github.com/Electrotechnique/TSynth-Teensy4.1/releases/tag/V3.03"
+        "file": "firmware/tsynth/firmware_V3_04.hex",
+        "notes": "https://github.com/Electrotechnique/TSynth-Teensy4.1/releases/tag/V3.04"
       }
     ]
   }
